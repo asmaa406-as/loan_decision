@@ -1,0 +1,101 @@
+applicant_id,age,gender,employment_status,monthly_income,loan_amount,credit_score,debt_to_income,education,marital_status,num_dependents,previous_default,city,bank_account_years,loan_decision
+LOA001,,male,Student,22373,28607.38,79.7,5151,Unknown,Married,4,N,Giza,0,Approved
+LOA002,25,F,Unemployed,47405,299651.26,77.1,46208,Master,Married,,Yes,Tanta,5,Rejected
+LOA003,38,,Student,19074,427693.71,,9035,Master,Married,12,Y,Giza,6,Rejected
+LOA004,35,Female,Employed,10218,260837.85,98.6,6799,Bachelor,Married,2,No,Alexandria,4,Approved
+LOA005,27,male,Self-employed,31804,,57.9,48163,Bachelor,Married,8,y,Assiut,6,Rejected
+LOA006,24,F,Employed,29046,245609.37,59,29543,Unknown,Divorced,3,yes,Alexandria,11,Rejected
+LOA007,35,female,Employed,7529,252319.32,56.5,32208,High School,Single,6,N,Cairo,,Approved
+LOA008,41,male,Unemployed,17577,410297.78,52.7,34869,Master,Married,0,Y,Mansoura,12,Rejected
+LOA009,42,female,Self-employed,43090,404238.56,66.3,29901,Diploma,Divorced,10,Yes,Alexandria,10,Rejected
+LOA010,45,Female,Student,25437,220957,49.8,42688,Master,Single,11,No,Tanta,,Approved
+LOA011,70,female,Employed,29024,220963.41,52,26075,High School,Divorced,3,No,Giza,,Rejected
+LOA012,28,male,Self-employed,48202,43719.08,88.1,45957,Master,Married,6,N,Cairo,2,Rejected
+LOA013,38,male,Unemployed,20392,252587.66,59,8352,Bachelor,Married,5,No,Tanta,7,Approved
+LOA014,51,M,Unemployed,,147163.41,56.5,8425,Diploma,Divorced,1,N,Assiut,8,Approved
+LOA015,66,F,Employed,16023,151308.1,60.6,34639,Unknown,Divorced,2,Y,Assiut,4,Rejected
+LOA016,45,female,Student,33067,233269.18,69.5,38919,Bachelor,Single,10,N,Cairo,2,Approved
+LOA017,41,F,Self-employed,27127,274837.71,63.3,47343,Master,Single,2,Yes,Cairo,10,Rejected
+LOA018,41,Male,Unemployed,33296,159093.53,90.5,14598,Bachelor,Single,2,N,,12,Approved
+LOA019,38,female,Employed,14370,9820.25,52.1,39143,Master,Single,7,Yes,Cairo,0,Rejected
+LOA020,22,M,Unemployed,33558,347129.21,81.1,48138,,Divorced,12,Yes,Tanta,4,Rejected
+LOA021,33,Male,Self-employed,33893,315571.44,68.4,24245,High School,Divorced,10,N,Cairo,7,Approved
+LOA022,46,F,Student,44663,408317.99,45.9,19732,Unknown,Single,7,,Alexandria,1,Rejected
+LOA023,70,female,Student,22078,200954.94,49,12772,High School,Divorced,,N,Giza,9,Approved
+LOA024,59,female,Self-employed,46088,26769.89,83.4,40058,High School,Divorced,3,No,Tanta,5,Rejected
+LOA025,39,Male,Employed,16518,219686.43,89,9300,Bachelor,Single,2,No,Alexandria,11,Rejected
+LOA026,63,female,Student,13381,109189.44,45.3,9632,,Divorced,,N,Alexandria,4,Approved
+LOA027,50,M,Employed,32638,217180.78,53.4,,High School,Single,6,No,Alexandria,2,Approved
+LOA028,25,Male,Student,43616,406285.25,60.3,3355,High School,Married,6,Yes,Mansoura,5,Rejected
+LOA029,37,M,Unemployed,23676,109878.25,40.3,19411,Bachelor,Married,7,No,Giza,2,Rejected
+LOA030,60,Female,Unemployed,21819,,99.5,48442,High School,Single,12,Y,Cairo,0,Rejected
+LOA031,55,M,Employed,40160,486650.2,,15826,Bachelor,Divorced,9,N,Tanta,0,Approved
+LOA032,50,Male,Unemployed,24464,211419.3,91.6,46166,Unknown,Single,7,Yes,Assiut,3,Rejected
+LOA033,65,F,Unemployed,18926,336304.77,95.2,19929,Master,Divorced,6,N,Alexandria,12,Approved
+LOA034,31,,Unemployed,23741,399623.95,86.8,27626,Master,Divorced,10,N,Assiut,8,Approved
+LOA035,59,F,Self-employed,18012,106630,58.5,46411,,Single,3,Yes,Alexandria,6,Rejected
+LOA036,56,F,Self-employed,19850,130874.34,41.6,15588,Diploma,Divorced,7,Yes,,4,Rejected
+LOA037,67,F,Employed,44122,472563.87,84.8,12062,Master,Single,12,No,Alexandria,0,Approved
+LOA038,,,Unemployed,35698,31962.82,65.7,27940,Diploma,Divorced,5,Yes,Alexandria,4,Rejected
+LOA039,28,F,Employed,41323,214953.51,41.2,23207,Unknown,Single,8,N,Mansoura,7,Approved
+LOA040,27,male,Unemployed,9495,416981.67,43.1,17162,Diploma,Single,2,Yes,Cairo,12,Rejected
+LOA040,27,male,Unemployed,94950,416981.67,43.1,17162,Diploma,Single,2,Yes,Cairo,12,Rejected
+LOA042,32,,Self-employed,26408,117437.65,61.3,5459,Master,Married,12,Yes,Cairo,3,Rejected
+LOA043,42,Female,Unemployed,36511,478580.71,57.2,29733,Bachelor,Married,7,,Cairo,6,Approved
+LOA044,26,female,,11619,209338.33,55,31508,Bachelor,Married,12,Yes,Cairo,5,Rejected
+LOA045,22,female,Unemployed,16188,293742.41,,48805,High School,Married,8,No,Mansoura,4,Approved
+LOA046,62,F,Self-employed,16497,469742.53,93.2,40259,Diploma,Married,7,No,Tanta,7,Approved
+LOA047,56,female,Student,40970,162704.45,62.9,13859,,Divorced,5,,Giza,11,Approved
+LOA048,59,male,Self-employed,,116494.4,43.2,37075,Bachelor,Divorced,,Y,Assiut,6,Rejected
+LOA049,65,female,Student,20241,124726.71,86.3,10994,Bachelor,Divorced,,Yes,Mansoura,3,Rejected
+LOA050,21,,Student,8079,148579.55,87.5,42652,Diploma,Married,3,No,Assiut,11,Rejected
+LOA051,23,female,Student,7561,162845.11,67,19969,Bachelor,Single,5,Y,,10,Rejected
+LOA052,46,Male,Self-employed,33594,154221.9,44.5,25712,Unknown,Married,12,Yes,,6,Rejected
+LOA053,65,Female,Employed,15510,435385.31,99.4,32883,Diploma,Single,1,Y,Assiut,1,Rejected
+LOA054,52,F,Self-employed,15706,348953.02,41.9,26617,Unknown,Divorced,8,,Alexandria,11,Rejected
+LOA055,35,male,Student,44957,426348.92,77.3,32951,Unknown,Single,9,Yes,Alexandria,10,Rejected
+LOA056,21,M,Self-employed,32002,361434.63,40.4,3316,Diploma,Single,1,,Cairo,10,Rejected
+LOA057,28,M,Student,19379,214102.89,86.9,,unknown,Married,2,Yes,Mansoura,0,Rejected
+LOA057,28,M,Student,19379,214102.89,86.9,,unknown,Married,2,Yes,Mansoura,0,Rejected
+LOA059,26,female,,39063,88464.2,79.9,5038,High School,Single,,Y,Alexandria,1,Rejected
+LOA060,38,male,Employed,17785,46646.48,49.9,17918,Master,Single,2,N,Alexandria,3,Approved
+LOA061,43,male,Unemployed,17269,452360.07,97.8,23576,Bachelor,Divorced,9,N,Assiut,7,Approved
+LOA062,67,male,Self-employed,45749,480244.26,84.4,,Diploma,Single,7,No,Alexandria,11,Approved
+LOA062,67,male,Self-employed,45749,480244.26,84.4,,Diploma,Single,7,No,Alexandria,11,Approved
+LOA064,19,male,Self-employed,25245,218448.91,49.6,30634,Master,Single,8,Y,Assiut,7,Rejected
+LOA065,23,Female,Employed,48306,208959.34,83.6,44269,Diploma,Divorced,5,Y,Assiut,8,Rejected
+LOA066,59,female,Self-employed,45807,464003.2,95.5,,Master,Divorced,3,No,Alexandria,1,Approved
+LOA067,40,M,Student,-27693,261502.66,,45587,Master,Divorced,3,No,Cairo,3,Approved
+LOA068,23,female,Self-employed,20445,387110.07,85.4,5456,Master,Divorced,8,N,Assiut,10,Approved
+LOA068,23,female,Self-employed,20445,387110.07,85.4,5456,Master,Divorced,8,N,Assiut,10,Approved
+LOA070,27,M,Employed,41168,378346.08,67.5,44615,Master,,9,Y,Giza,8,Rejected
+LOA071,49,Male,Unemployed,26644,193365.18,84.6,27489,Bachelor,Married,11,No,Assiut,9,Approved
+LOA072,40,female,Self-employed,36949,26711.2,56.2,31719,,Single,5,No,Alexandria,8,Approved
+LOA073,20,male,,31591,6426.09,46.1,6996,Master,Single,0,N,Tanta,6,Approved
+LOA074,32,M,Unemployed,36884,442892.53,91.3,48473,Bachelor,Single,0,N,Giza,,Rejected
+LOA075,34,M,Employed,25449,74500.56,60.1,28418,,Divorced,12,N,Tanta,1,Approved
+LOA076,31,F,Employed,22313,332481.97,91.1,33700,Master,Married,7,No,Giza,11,Rejected
+LOA077,30,male,Employed,,162119.29,98.1,20430,High School,Divorced,10,N,Mansoura,1,Approved
+LOA078,25,M,Employed,35073,461888.95,85.3,38038,High School,Divorced,8,N,Giza,2,Approved
+LOA079,58,M,Self-employed,26746,464176.2,41.4,27618,Diploma,Single,9,No,Assiut,12,Approved
+LOA080,24,female,Unemployed,13939,100139.72,69.3,10307,Bachelor,Single,12,N,Assiut,8,Approved
+LOA081,19,male,Employed,42903,316763.23,57.9,29446,Diploma,,7,Y,Assiut,9,Rejected
+LOA082,37,female,Self-employed,14195,452190,90.8,31608,High School,Married,0,Y,Assiut,,Rejected
+LOA083,41,Male,Employed,16210,464776.78,70.6,,Master,Divorced,3,N,Cairo,9,Approved
+LOA084,45,Male,Unemployed,7749,409434.16,57,47599,High School,Married,2,Yes,Tanta,11,Rejected
+LOA085,60,F,,15023,250032.6,86.4,20605,High School,Single,1,N,Cairo,0,Approved
+LOA086,42,Male,Self-employed,8200,137704.45,80.3,42446,Unknown,Married,9,Yes,Cairo,10,Rejected
+LOA087,,M,Unemployed,16533,141070.15,50,33415,,Married,3,No,Alexandria,9,Approved
+LOA088,68,F,Self-employed,21573,141998.97,76.5,9327,Bachelor,Single,4,No,Mansoura,1,Approved
+LOA089,38,female,Employed,13382,137037.85,71.1,36068,Unknown,,9,Y,Giza,12,Rejected
+LOA090,57,M,Self-employed,42076,17308.21,57.8,21918,Unknown,Married,11,Y,Tanta,3,Rejected
+LOA091,53,male,Student,39225,76548.97,60,26605,Unknown,Single,4,Yes,Tanta,10,Rejected
+LOA092,36,M,Student,31439,281793.42,88,26949,High School,Single,35,No,Alexandria,,Approved
+LOA093,18,Female,Student,34380,208500.54,,42786,Diploma,Divorced,9,Yes,Mansoura,10,Rejected
+LOA094,24,M,Self-employed,33928,359598.46,,19123,Master,Divorced,8,N,Alexandria,7,Approved
+LOA095,35,Male,Unemployed,39259,375426.91,65.8,7559,,Single,1,,Tanta,4,Approved
+LOA096,49,male,Self-employed,,377008.81,46.6,16087,Diploma,Single,,No,Giza,9,Approved
+LOA097,36,Male,Self-employed,36577,155653.36,98.6,31968,High School,Divorced,10,No,Mansoura,12,Approved
+LOA098,27,M,Student,46317,216662.27,85,5912,Diploma,Married,2,N,Cairo,10,Approved
+LOA099,37,female,Unemployed,29148,377964.73,94.7,24353,Unknown,Divorced,10,Y,Giza,11,Rejected
+LOA100,69,female,Unemployed,13561,367415.97,87.9,26476,Master,Single,10,N,Alexandria,10,Approved
